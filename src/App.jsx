@@ -9,6 +9,7 @@ export default function App() {
     <div>
      
       <Lista itens = {meusItens}/>
+      <Lista itens={[]}/>
     </div>
   )
 }
